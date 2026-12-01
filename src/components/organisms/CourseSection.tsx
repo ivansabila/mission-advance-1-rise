@@ -7,10 +7,10 @@ import Button from "../atoms/Button";
 import useCourseSection from "../../hooks/useCourseSection";
 import CourseDetailModal from "./CourseDetailModal";
 import CourseFormModal from "./CourseFormModal";
-import type { CourseCategoryValue } from "../../types/course.types";
+import type { CourseFilterValue } from "../../types/course.types";
 
 const CourseSection = () => {
-    const [activeCategory, setActiveCategory] = useState<CourseCategoryValue>("all");
+    const [activeCategory, setActiveCategory] = useState<CourseFilterValue>("business");
 
     const {
         isCustom,
